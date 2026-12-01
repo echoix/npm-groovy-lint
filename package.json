@@ -58,7 +58,7 @@
     "find-java-home": "^2.0.0",
     "find-package-json": "^1.2.0",
     "fs-extra": "^11.0.0",
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "import-fresh": "^4.0.0",
     "java-caller": "^4.3.2",
     "js-yaml": "^4.1.0",
